@@ -1,5 +1,5 @@
 {
-  "audited_at_utc": "2026-12-14T20:26:53.446024+00:00",
+  "audited_at_utc": "2026-12-16T00:01:52.967700+00:00",
   "overall_hit_rate": 0.5222222222222223,
   "excluded_miners": [
     "ANG"
@@ -1331,8 +1331,8 @@
       "miner": "PAN",
       "pred_return_pct": 0.4203996249527659,
       "realized_return_pct": -4.677060133630285,
-      "realized_day_high": 23.35,
-      "realized_day_high_pct": 4.01,
+      "realized_day_high": 22.92,
+      "realized_day_high_pct": 2.09,
       "price_currency": "ZAR",
       "predicted_direction": "LONG",
       "actual_direction": "SHORT",
@@ -1346,8 +1346,8 @@
       "miner": "SSW",
       "pred_return_pct": 0.46694132583425374,
       "realized_return_pct": -4.465301478953354,
-      "realized_day_high": 35.27,
-      "realized_day_high_pct": 0.31,
+      "realized_day_high": 35.26,
+      "realized_day_high_pct": 0.28,
       "price_currency": "ZAR",
       "predicted_direction": "LONG",
       "actual_direction": "SHORT",
