@@ -1,5 +1,5 @@
 {
-  "audited_at_utc": "2026-12-16T15:06:02.353626+00:00",
+  "audited_at_utc": "2026-12-17T10:47:05.978877+00:00",
   "excluded_miners": [
     "ANG"
   ],
@@ -42,7 +42,7 @@
       "signal_date": "2026-11-18",
       "n": 5,
       "hits": 0.0,
-      "mae_pct": 2.4419294289105826,
+      "mae_pct": 2.441929428910582,
       "avg_pred_pct": -1.4940439000990726,
       "avg_real_pct": 0.9478855288115096,
       "hit_rate": 0.0,
@@ -110,7 +110,7 @@
       "signal_date": "2026-11-25",
       "n": 5,
       "hits": 5.0,
-      "mae_pct": 2.933656278094551,
+      "mae_pct": 2.9336562780945514,
       "avg_pred_pct": 2.201253709866454,
       "avg_real_pct": 5.134909987961005,
       "hit_rate": 1.0,
@@ -144,7 +144,7 @@
       "signal_date": "2026-12-01",
       "n": 5,
       "hits": 4.0,
-      "mae_pct": 1.2907213871299656,
+      "mae_pct": 1.2907213871299659,
       "avg_pred_pct": 0.629502510328274,
       "avg_real_pct": 1.1165451493471257,
       "hit_rate": 0.8,
@@ -197,7 +197,7 @@
       "hits": 3.0,
       "mae_pct": 1.4204365759226882,
       "avg_pred_pct": -0.33736959077191403,
-      "avg_real_pct": 0.4499429848628145,
+      "avg_real_pct": 0.4499429848628146,
       "hit_rate": 0.6,
       "gold_pct": -0.06,
       "gdx_pct": -0.86,
@@ -230,7 +230,7 @@
       "n": 5,
       "hits": 0.0,
       "mae_pct": 2.9892613828447643,
-      "avg_pred_pct": 0.13650628296056566,
+      "avg_pred_pct": 0.13650628296056563,
       "avg_real_pct": -2.852755099884199,
       "hit_rate": 0.0,
       "gold_pct": 0.26,
@@ -263,7 +263,7 @@
       "signal_date": "2026-12-11",
       "n": 5,
       "hits": 1.0,
-      "mae_pct": 3.0699810945745174,
+      "mae_pct": 3.069981094574517,
       "avg_pred_pct": 0.5605310284283342,
       "avg_real_pct": -2.478390639680408,
       "hit_rate": 0.2,
@@ -281,7 +281,7 @@
       "n": 5,
       "hits": 2.0,
       "mae_pct": 1.4164475773830802,
-      "avg_pred_pct": -0.8556415162783562,
+      "avg_pred_pct": -0.8556415162783564,
       "avg_real_pct": 0.5608060611047239,
       "hit_rate": 0.4,
       "gold_pct": -1.53,
@@ -292,47 +292,64 @@
       "cumulative_n": 85,
       "cumulative_hits": 42.0,
       "cumulative_hit_rate": 0.4941
+    },
+    {
+      "signal_date": "2026-12-16",
+      "n": 5,
+      "hits": 3.0,
+      "mae_pct": 0.5836403187277671,
+      "avg_pred_pct": -0.34004413962966884,
+      "avg_real_pct": -0.15985327502947122,
+      "hit_rate": 0.6,
+      "gold_pct": -2.0,
+      "gdx_pct": -2.76,
+      "hiconv_n": null,
+      "hiconv_hits": null,
+      "hiconv_hit_rate": null,
+      "cumulative_n": 90,
+      "cumulative_hits": 45.0,
+      "cumulative_hit_rate": 0.5
     }
   ],
   "cumulative": {
-    "n": 85,
-    "hit_rate": 0.4941
+    "n": 90,
+    "hit_rate": 0.5
   },
   "by_miner": [
     {
       "miner": "DRD",
-      "n": 17,
-      "hits": 8.0,
-      "hit_rate": 0.4706,
-      "mae_pct": 1.8829
+      "n": 18,
+      "hits": 9.0,
+      "hit_rate": 0.5,
+      "mae_pct": 1.8173
     },
     {
       "miner": "GFI",
-      "n": 17,
+      "n": 18,
       "hits": 8.0,
-      "hit_rate": 0.4706,
-      "mae_pct": 2.1685
+      "hit_rate": 0.4444,
+      "mae_pct": 2.0669
     },
     {
       "miner": "HAR",
-      "n": 17,
-      "hits": 10.0,
-      "hit_rate": 0.5882,
-      "mae_pct": 2.2977
+      "n": 18,
+      "hits": 11.0,
+      "hit_rate": 0.6111,
+      "mae_pct": 2.1859
     },
     {
       "miner": "PAN",
-      "n": 17,
-      "hits": 9.0,
-      "hit_rate": 0.5294,
-      "mae_pct": 2.3421
+      "n": 18,
+      "hits": 10.0,
+      "hit_rate": 0.5556,
+      "mae_pct": 2.2131
     },
     {
       "miner": "SSW",
-      "n": 17,
+      "n": 18,
       "hits": 7.0,
-      "hit_rate": 0.4118,
-      "mae_pct": 2.8445
+      "hit_rate": 0.3889,
+      "mae_pct": 2.7737
     }
   ],
   "forward_horizon_days": 1,
