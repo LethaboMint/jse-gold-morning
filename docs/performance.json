@@ -1,5 +1,5 @@
 {
-  "audited_at_utc": "2026-12-22T11:00:12.506286+00:00",
+  "audited_at_utc": "2026-12-23T11:11:12.428392+00:00",
   "excluded_miners": [
     "ANG"
   ],
@@ -43,7 +43,7 @@
       "n": 5,
       "hits": 1.0,
       "mae_pct": 4.928987775104656,
-      "avg_pred_pct": 0.11457516690493057,
+      "avg_pred_pct": 0.11457516690493055,
       "avg_real_pct": -4.814412608199725,
       "hit_rate": 0.2,
       "gold_pct": -1.03,
@@ -77,7 +77,7 @@
       "n": 5,
       "hits": 2.0,
       "mae_pct": 0.9141984946172137,
-      "avg_pred_pct": -0.7470443719667316,
+      "avg_pred_pct": -0.7470443719667317,
       "avg_real_pct": 0.04541432519899802,
       "hit_rate": 0.4,
       "gold_pct": 0.16,
@@ -110,8 +110,8 @@
       "signal_date": "2026-12-02",
       "n": 5,
       "hits": 5.0,
-      "mae_pct": 1.9650325967519755,
-      "avg_pred_pct": 0.17612286400373067,
+      "mae_pct": 1.9650325967519753,
+      "avg_pred_pct": 0.17612286400373064,
       "avg_real_pct": 2.141155460755706,
       "hit_rate": 1.0,
       "gold_pct": 1.67,
@@ -265,7 +265,7 @@
       "hits": 4.0,
       "mae_pct": 1.4362429092112001,
       "avg_pred_pct": -0.2220434213762296,
-      "avg_real_pct": -1.5092159619917167,
+      "avg_real_pct": -1.509215961991717,
       "hit_rate": 0.8,
       "gold_pct": 2.6,
       "gdx_pct": 1.93,
@@ -296,24 +296,24 @@
     {
       "signal_date": "2026-12-21",
       "n": 5,
-      "hits": 0.0,
-      "mae_pct": 0.9974281931077641,
+      "hits": 4.0,
+      "mae_pct": 0.9784976407194194,
       "avg_pred_pct": 0.24239921906300183,
-      "avg_real_pct": -0.7550289740447624,
-      "hit_rate": 0.0,
+      "avg_real_pct": 1.0570854118992967,
+      "hit_rate": 0.8,
       "gold_pct": -1.15,
       "gdx_pct": -0.78,
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
       "cumulative_n": 90,
-      "cumulative_hits": 49.0,
-      "cumulative_hit_rate": 0.5444
+      "cumulative_hits": 53.0,
+      "cumulative_hit_rate": 0.5889
     }
   ],
   "cumulative": {
     "n": 90,
-    "hit_rate": 0.5444
+    "hit_rate": 0.5889
   },
   "by_miner": [
     {
@@ -321,35 +321,35 @@
       "n": 18,
       "hits": 10.0,
       "hit_rate": 0.5556,
-      "mae_pct": 1.562
+      "mae_pct": 1.4611
     },
     {
       "miner": "GFI",
       "n": 18,
-      "hits": 9.0,
-      "hit_rate": 0.5,
-      "mae_pct": 1.6789
+      "hits": 10.0,
+      "hit_rate": 0.5556,
+      "mae_pct": 1.6909
     },
     {
       "miner": "HAR",
       "n": 18,
-      "hits": 12.0,
-      "hit_rate": 0.6667,
-      "mae_pct": 1.7213
+      "hits": 13.0,
+      "hit_rate": 0.7222,
+      "mae_pct": 1.7001
     },
     {
       "miner": "PAN",
       "n": 18,
-      "hits": 10.0,
-      "hit_rate": 0.5556,
-      "mae_pct": 1.9609
+      "hits": 11.0,
+      "hit_rate": 0.6111,
+      "mae_pct": 2.0677
     },
     {
       "miner": "SSW",
       "n": 18,
-      "hits": 8.0,
-      "hit_rate": 0.4444,
-      "mae_pct": 2.3351
+      "hits": 9.0,
+      "hit_rate": 0.5,
+      "mae_pct": 2.3332
     }
   ],
   "forward_horizon_days": 1,
