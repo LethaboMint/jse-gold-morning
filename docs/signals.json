@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T11:20:08.784247+00:00",
+  "generated_at_utc": "2026-12-28T12:49:11.400812+00:00",
   "signal_date": "2026-12-24",
   "forward_horizon_days": 1,
   "forward_horizon_label": "next JSE session (t+1)",
@@ -7,7 +7,7 @@
   "data_source": "yahoo_finance",
   "market": {
     "data_source": "yahoo_finance",
-    "fetched_at_utc": "2026-12-25T11:20:07.426229+00:00",
+    "fetched_at_utc": "2026-12-28T12:49:10.345847+00:00",
     "signal_date": "2026-12-24",
     "gold": {
       "ticker": "GC=F",
@@ -94,7 +94,7 @@
   "return_zar_t": -0.0006971513644988825,
   "signals": [
     {
-      "run_ts_utc": "2026-12-25T11:20:08.784418+00:00",
+      "run_ts_utc": "2026-12-28T12:49:11.401003+00:00",
       "signal_date": "2026-12-24",
       "rules_mode": "dashboard",
       "miner": "HAR",
@@ -120,7 +120,7 @@
       "pred_return_fwd": -0.00042390629983696596
     },
     {
-      "run_ts_utc": "2026-12-25T11:20:08.784418+00:00",
+      "run_ts_utc": "2026-12-28T12:49:11.401003+00:00",
       "signal_date": "2026-12-24",
       "rules_mode": "dashboard",
       "miner": "GFI",
@@ -146,7 +146,7 @@
       "pred_return_fwd": -0.00026485853161194173
     },
     {
-      "run_ts_utc": "2026-12-25T11:20:08.784418+00:00",
+      "run_ts_utc": "2026-12-28T12:49:11.401003+00:00",
       "signal_date": "2026-12-24",
       "rules_mode": "dashboard",
       "miner": "ANG",
@@ -172,7 +172,7 @@
       "pred_return_fwd": -0.0005968172739498211
     },
     {
-      "run_ts_utc": "2026-12-25T11:20:08.784418+00:00",
+      "run_ts_utc": "2026-12-28T12:49:11.401003+00:00",
       "signal_date": "2026-12-24",
       "rules_mode": "dashboard",
       "miner": "DRD",
@@ -198,7 +198,7 @@
       "pred_return_fwd": 7.316567606951898e-05
     },
     {
-      "run_ts_utc": "2026-12-25T11:20:08.784418+00:00",
+      "run_ts_utc": "2026-12-28T12:49:11.401003+00:00",
       "signal_date": "2026-12-24",
       "rules_mode": "dashboard",
       "miner": "PAN",
@@ -224,7 +224,7 @@
       "pred_return_fwd": 0.0034259465390052792
     },
     {
-      "run_ts_utc": "2026-12-25T11:20:08.784418+00:00",
+      "run_ts_utc": "2026-12-28T12:49:11.401003+00:00",
       "signal_date": "2026-12-24",
       "rules_mode": "dashboard",
       "miner": "SSW",
