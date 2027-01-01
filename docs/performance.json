@@ -1,26 +1,9 @@
 {
-  "audited_at_utc": "2026-12-31T11:57:10.977083+00:00",
+  "audited_at_utc": "2027-01-01T12:12:03.250391+00:00",
   "excluded_miners": [
     "ANG"
   ],
   "daily": [
-    {
-      "signal_date": "2026-11-30",
-      "n": 5,
-      "hits": 2.0,
-      "mae_pct": 0.9141984946172139,
-      "avg_pred_pct": -0.7470443719667316,
-      "avg_real_pct": 0.04541432519899802,
-      "hit_rate": 0.4,
-      "gold_pct": 0.16,
-      "gdx_pct": -1.45,
-      "hiconv_n": null,
-      "hiconv_hits": null,
-      "hiconv_hit_rate": null,
-      "cumulative_n": 5,
-      "cumulative_hits": 2.0,
-      "cumulative_hit_rate": 0.4
-    },
     {
       "signal_date": "2026-12-01",
       "n": 5,
@@ -34,15 +17,15 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 10,
-      "cumulative_hits": 6.0,
-      "cumulative_hit_rate": 0.6
+      "cumulative_n": 5,
+      "cumulative_hits": 4.0,
+      "cumulative_hit_rate": 0.8
     },
     {
       "signal_date": "2026-12-02",
       "n": 5,
       "hits": 5.0,
-      "mae_pct": 1.9650325967519755,
+      "mae_pct": 1.9650325967519753,
       "avg_pred_pct": 0.17612286400373064,
       "avg_real_pct": 2.141155460755706,
       "hit_rate": 1.0,
@@ -51,9 +34,9 @@
       "hiconv_n": 1.0,
       "hiconv_hits": 1.0,
       "hiconv_hit_rate": 1.0,
-      "cumulative_n": 15,
-      "cumulative_hits": 11.0,
-      "cumulative_hit_rate": 0.7333
+      "cumulative_n": 10,
+      "cumulative_hits": 9.0,
+      "cumulative_hit_rate": 0.9
     },
     {
       "signal_date": "2026-12-03",
@@ -68,16 +51,16 @@
       "hiconv_n": 5.0,
       "hiconv_hits": 1.0,
       "hiconv_hit_rate": 0.2,
-      "cumulative_n": 20,
-      "cumulative_hits": 12.0,
-      "cumulative_hit_rate": 0.6
+      "cumulative_n": 15,
+      "cumulative_hits": 10.0,
+      "cumulative_hit_rate": 0.6667
     },
     {
       "signal_date": "2026-12-07",
       "n": 5,
       "hits": 3.0,
-      "mae_pct": 1.4204365759226882,
-      "avg_pred_pct": -0.33736959077191403,
+      "mae_pct": 1.420436575922688,
+      "avg_pred_pct": -0.3373695907719141,
       "avg_real_pct": 0.4499429848628145,
       "hit_rate": 0.6,
       "gold_pct": -0.06,
@@ -85,9 +68,9 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 25,
-      "cumulative_hits": 15.0,
-      "cumulative_hit_rate": 0.6
+      "cumulative_n": 20,
+      "cumulative_hits": 13.0,
+      "cumulative_hit_rate": 0.65
     },
     {
       "signal_date": "2026-12-08",
@@ -102,16 +85,16 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 30,
-      "cumulative_hits": 16.0,
-      "cumulative_hit_rate": 0.5333
+      "cumulative_n": 25,
+      "cumulative_hits": 14.0,
+      "cumulative_hit_rate": 0.56
     },
     {
       "signal_date": "2026-12-09",
       "n": 5,
       "hits": 0.0,
-      "mae_pct": 2.9892613828447647,
-      "avg_pred_pct": 0.13650628296056566,
+      "mae_pct": 2.9892613828447643,
+      "avg_pred_pct": 0.13650628296056563,
       "avg_real_pct": -2.852755099884199,
       "hit_rate": 0.0,
       "gold_pct": 0.26,
@@ -119,9 +102,9 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 35,
-      "cumulative_hits": 16.0,
-      "cumulative_hit_rate": 0.4571
+      "cumulative_n": 30,
+      "cumulative_hits": 14.0,
+      "cumulative_hit_rate": 0.4667
     },
     {
       "signal_date": "2026-12-10",
@@ -136,15 +119,15 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 40,
-      "cumulative_hits": 21.0,
-      "cumulative_hit_rate": 0.525
+      "cumulative_n": 35,
+      "cumulative_hits": 19.0,
+      "cumulative_hit_rate": 0.5429
     },
     {
       "signal_date": "2026-12-11",
       "n": 5,
       "hits": 1.0,
-      "mae_pct": 3.0699810945745165,
+      "mae_pct": 3.069981094574517,
       "avg_pred_pct": 0.5605310284283342,
       "avg_real_pct": -2.478390639680408,
       "hit_rate": 0.2,
@@ -153,16 +136,16 @@
       "hiconv_n": 3.0,
       "hiconv_hits": 1.0,
       "hiconv_hit_rate": 0.3333,
-      "cumulative_n": 45,
-      "cumulative_hits": 22.0,
-      "cumulative_hit_rate": 0.4889
+      "cumulative_n": 40,
+      "cumulative_hits": 20.0,
+      "cumulative_hit_rate": 0.5
     },
     {
       "signal_date": "2026-12-14",
       "n": 5,
       "hits": 2.0,
       "mae_pct": 1.4164475773830802,
-      "avg_pred_pct": -0.8556415162783564,
+      "avg_pred_pct": -0.8556415162783562,
       "avg_real_pct": 0.5608060611047239,
       "hit_rate": 0.4,
       "gold_pct": -1.53,
@@ -170,9 +153,9 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 50,
-      "cumulative_hits": 24.0,
-      "cumulative_hit_rate": 0.48
+      "cumulative_n": 45,
+      "cumulative_hits": 22.0,
+      "cumulative_hit_rate": 0.4889
     },
     {
       "signal_date": "2026-12-16",
@@ -187,26 +170,26 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 55,
-      "cumulative_hits": 27.0,
-      "cumulative_hit_rate": 0.4909
+      "cumulative_n": 50,
+      "cumulative_hits": 25.0,
+      "cumulative_hit_rate": 0.5
     },
     {
       "signal_date": "2026-12-17",
       "n": 5,
       "hits": 4.0,
-      "mae_pct": 1.4362429092112001,
+      "mae_pct": 1.4362429092112,
       "avg_pred_pct": -0.2220434213762296,
-      "avg_real_pct": -1.509215961991717,
+      "avg_real_pct": -1.5092159619917167,
       "hit_rate": 0.8,
       "gold_pct": 2.6,
       "gdx_pct": 1.93,
       "hiconv_n": 3.0,
       "hiconv_hits": 2.0,
       "hiconv_hit_rate": 0.6667,
-      "cumulative_n": 60,
-      "cumulative_hits": 31.0,
-      "cumulative_hit_rate": 0.5167
+      "cumulative_n": 55,
+      "cumulative_hits": 29.0,
+      "cumulative_hit_rate": 0.5273
     },
     {
       "signal_date": "2026-12-18",
@@ -221,16 +204,16 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 65,
-      "cumulative_hits": 36.0,
-      "cumulative_hit_rate": 0.5538
+      "cumulative_n": 60,
+      "cumulative_hits": 34.0,
+      "cumulative_hit_rate": 0.5667
     },
     {
       "signal_date": "2026-12-21",
       "n": 5,
       "hits": 4.0,
       "mae_pct": 0.9784976407194191,
-      "avg_pred_pct": 0.24239921906300177,
+      "avg_pred_pct": 0.24239921906300183,
       "avg_real_pct": 1.0570854118992967,
       "hit_rate": 0.8,
       "gold_pct": -1.15,
@@ -238,9 +221,9 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 70,
-      "cumulative_hits": 40.0,
-      "cumulative_hit_rate": 0.5714
+      "cumulative_n": 65,
+      "cumulative_hits": 38.0,
+      "cumulative_hit_rate": 0.5846
     },
     {
       "signal_date": "2026-12-23",
@@ -255,33 +238,33 @@
       "hiconv_n": 5.0,
       "hiconv_hits": 5.0,
       "hiconv_hit_rate": 1.0,
-      "cumulative_n": 75,
-      "cumulative_hits": 45.0,
-      "cumulative_hit_rate": 0.6
+      "cumulative_n": 70,
+      "cumulative_hits": 43.0,
+      "cumulative_hit_rate": 0.6143
     },
     {
       "signal_date": "2026-12-24",
       "n": 5,
       "hits": 3.0,
-      "mae_pct": 3.268650857716912,
-      "avg_pred_pct": 0.046709506255121706,
-      "avg_real_pct": -3.2219413514617896,
+      "mae_pct": 3.2686508577169113,
+      "avg_pred_pct": 0.0467095062551217,
+      "avg_real_pct": -3.2219413514617905,
       "hit_rate": 0.6,
       "gold_pct": 0.77,
       "gdx_pct": 0.7,
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 80,
-      "cumulative_hits": 48.0,
-      "cumulative_hit_rate": 0.6
+      "cumulative_n": 75,
+      "cumulative_hits": 46.0,
+      "cumulative_hit_rate": 0.6133
     },
     {
       "signal_date": "2026-12-28",
       "n": 5,
       "hits": 1.0,
       "mae_pct": 0.7379418671745934,
-      "avg_pred_pct": -0.02954301381851453,
+      "avg_pred_pct": -0.02954301381851452,
       "avg_real_pct": 0.6235450994369152,
       "hit_rate": 0.2,
       "gold_pct": -1.2,
@@ -289,9 +272,9 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 85,
-      "cumulative_hits": 49.0,
-      "cumulative_hit_rate": 0.5765
+      "cumulative_n": 80,
+      "cumulative_hits": 47.0,
+      "cumulative_hit_rate": 0.5875
     },
     {
       "signal_date": "2026-12-29",
@@ -306,9 +289,9 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 90,
-      "cumulative_hits": 53.0,
-      "cumulative_hit_rate": 0.5889
+      "cumulative_n": 85,
+      "cumulative_hits": 51.0,
+      "cumulative_hit_rate": 0.6
     },
     {
       "signal_date": "2026-12-30",
@@ -323,53 +306,53 @@
       "hiconv_n": null,
       "hiconv_hits": null,
       "hiconv_hit_rate": null,
-      "cumulative_n": 95,
-      "cumulative_hits": 54.0,
-      "cumulative_hit_rate": 0.5684
+      "cumulative_n": 90,
+      "cumulative_hits": 52.0,
+      "cumulative_hit_rate": 0.5778
     }
   ],
   "cumulative": {
-    "n": 95,
-    "hit_rate": 0.5684
+    "n": 90,
+    "hit_rate": 0.5778
   },
   "by_miner": [
     {
       "miner": "DRD",
-      "n": 19,
+      "n": 18,
       "hits": 10.0,
-      "hit_rate": 0.5263,
-      "mae_pct": 1.4757
+      "hit_rate": 0.5556,
+      "mae_pct": 1.4905
     },
     {
       "miner": "GFI",
-      "n": 19,
+      "n": 18,
       "hits": 10.0,
-      "hit_rate": 0.5263,
-      "mae_pct": 1.4678
+      "hit_rate": 0.5556,
+      "mae_pct": 1.4559
     },
     {
       "miner": "HAR",
-      "n": 19,
-      "hits": 14.0,
-      "hit_rate": 0.7368,
-      "mae_pct": 1.4101
+      "n": 18,
+      "hits": 13.0,
+      "hit_rate": 0.7222,
+      "mae_pct": 1.4873
     },
     {
       "miner": "PAN",
-      "n": 19,
-      "hits": 10.0,
-      "hit_rate": 0.5263,
-      "mae_pct": 1.6676
+      "n": 18,
+      "hits": 9.0,
+      "hit_rate": 0.5,
+      "mae_pct": 1.7433
     },
     {
       "miner": "SSW",
-      "n": 19,
+      "n": 18,
       "hits": 10.0,
-      "hit_rate": 0.5263,
-      "mae_pct": 2.0162
+      "hit_rate": 0.5556,
+      "mae_pct": 2.0529
     }
   ],
   "forward_horizon_days": 1,
   "history_trading_days": 22,
-  "history_from": "2026-11-30"
+  "history_from": "2026-12-01"
 }
